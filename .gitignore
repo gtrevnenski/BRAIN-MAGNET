@@ -1,0 +1,18 @@
+# Pretrained model checkpoints
+*.pth
+
+# Python package installation metadata
+*.egg-info/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# Local benchmark inputs and job outputs
+/data/
+/results/benchmark/
+/logs/bm_benchmark-*.out
