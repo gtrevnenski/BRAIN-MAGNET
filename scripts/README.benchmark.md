@@ -6,6 +6,16 @@ Run from the repository root on Snellius. The benchmark uses the pretrained NSC 
 
 `prediction` is the model output for the reference window. `cb_raw` is the absolute contribution of the observed reference nucleotide at the target, computed with the smoke-tested hypothetical DeepSHAP implementation and 100 dinucleotide-shuffled backgrounds. Every window starts with seed 913. The score measures reference nucleotide importance. Every output score comes from fresh reference-window inference.
 
+## Benchmark downloads
+
+The [benchmark v1.0.0 release](https://github.com/gtrevnenski/BRAIN-MAGNET/releases/tag/benchmark-v1.0.0) contains 23,304 scored records.
+
+| Dataset | Records | TSV |
+| --- | ---: | --- |
+| Lee | 7,079 | [Download](https://github.com/gtrevnenski/BRAIN-MAGNET/releases/download/benchmark-v1.0.0/lee_bm_complete.tsv) |
+| Guo | 2,221 | [Download](https://github.com/gtrevnenski/BRAIN-MAGNET/releases/download/benchmark-v1.0.0/guo_bm_complete.tsv) |
+| Koornstra | 14,004 | [Download](https://github.com/gtrevnenski/BRAIN-MAGNET/releases/download/benchmark-v1.0.0/koornstra_bm_complete.tsv) |
+
 ## Input reconciliation
 
 - Lee uses Table S1B labels and the matching uploaded BED and VCF. The selection includes all 683 emVars and 6,396 MPRA-nonallelic records.
